@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BLACKLINE AUTO — Детейлинг</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#090909;color:#fff;font-family:Arial,sans-serif}
+header{height:85px;display:flex;align-items:center;justify-content:space-between;padding:0 8%;border-bottom:1px solid #252525}
+.logo{font-size:25px;font-weight:900;letter-spacing:3px}
+.logo span{color:#e63232}
+nav a{color:#bbb;text-decoration:none;margin-left:28px;font-size:14px}
+nav a:hover{color:#e63232}
+.hero{min-height:650px;display:flex;align-items:center;padding:80px 10%;background:linear-gradient(90deg,#090909 5%,rgba(9,9,9,.88) 42%,rgba(9,9,9,.2)),url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1800') center/cover}
+.hero-content{max-width:650px}
+.tag{color:#ef4141;letter-spacing:4px;font-size:13px;font-weight:bold}
+h1{font-size:clamp(45px,7vw,82px);line-height:1.05;margin:25px 0}
+h1 span{color:#e63232}
+.hero p{color:#bbb;line-height:1.8;font-size:17px;max-width:480px}
+.btn{display:inline-block;background:#e63232;color:white;text-decoration:none;padding:18px 30px;margin-top:35px;font-weight:bold;transition:.3s}
+.btn:hover{background:#ad1717;transform:translateY(-3px)}
+section{padding:90px 10%}
+.section-tag{color:#e63232;letter-spacing:3px;font-size:12px;font-weight:bold}
+h2{font-size:38px;margin:15px 0 40px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#151515;border:1px solid #282828;padding:30px;transition:.3s}
+.card:hover{border-color:#e63232;transform:translateY(-5px)}
+.card .num{color:#e63232;font-size:13px}
+.card h3{margin:20px 0 12px;font-size:22px}
+.card p{color:#999;line-height:1.7;font-size:14px}
+.price{margin-top:25px;font-size:20px;font-weight:bold}
+.price span{color:#e63232}
+.about{background:#121212}
+.about p{color:#aaa;line-height:1.9;max-width:700px}
+.contact{background:#e63232;text-align:center}
+.contact .section-tag{color:#fff}
+.contact h2{margin-bottom:15px}
+.contact p{color:#ffe0e0}
+.contact .btn{background:#fff;color:#111}
+footer{padding:30px;text-align:center;color:#666;border-top:1px solid #252525;font-size:13px}
+@media(max-width:750px){
+header{padding:0 5%;height:auto;min-height:75px;flex-wrap:wrap;gap:15px;padding-top:15px;padding-bottom:15px}
+nav{width:100%;display:flex;gap:15px;flex-wrap:wrap}
+nav a{margin:0;font-size:12px}
+.hero{min-height:570px;padding:65px 7%;background-position:60% center}
+section{padding:65px 7%}
+.services{grid-template-columns:1fr}
+h2{font-size:31px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">BLACK<span>LINE</span></div>
+<nav>
+<a href="#services">Услуги</a>
+<a href="#about">О нас</a>
+<a href="#contact">Контакты</a>
+</nav>
+</header>
+
+<div class="hero">
+<div class="hero-content">
+<div class="tag">PREMIUM AUTO DETAILING</div>
+<h1>ТВОЙ АВТОМОБИЛЬ.<br><span>НАШ СТАНДАРТ.</span></h1>
+<p>Профессиональный детейлинг, глубокая очистка и защита автомобиля. Без компромиссов в качестве.</p>
+<a class="btn" href="#contact">ЗАПИСАТЬСЯ →</a>
+</div>
+</div>
+
+<section id="services">
+<div class="section-tag">ЧТО МЫ ДЕЛАЕМ</div>
+<h2>Наши услуги</h2>
+<div class="services">
+<div class="card">
+<div class="num">01 / DETAILING</div>
+<h3>Детейлинг мойка</h3>
+<p>Бережная очистка кузова, дисков и труднодоступных мест.</p>
+<div class="price">от <span>8 000 ₸</span></div>
+</div>
+<div class="card">
+<div class="num">02 / POLISHING</div>
+<h3>Полировка кузова</h3>
+<p>Возвращаем блеск лакокрасочному покрытию и убираем мелкие дефекты.</p>
+<div class="price">от <span>35 000 ₸</span></div>
+</div>
+<div class="card">
+<div class="num">03 / PROTECTION</div>
+<h3>Защита кузова</h3>
+<p>Защитные покрытия для сохранения внешнего вида автомобиля.</p>
+<div class="price">от <span>50 000 ₸</span></div>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="section-tag">BLACKLINE PHILOSOPHY</div>
+<h2>Детали решают всё.</h2>
+<p>BLACKLINE AUTO — концепция премиального автомобильного ухода. Мы уделяем внимание каждой детали, используем профессиональный подход и стремимся к безупречному результату.</p>
+</section>
+
+<section class="contact" id="contact">
+<div class="section-tag">READY FOR A NEW LOOK?</div>
+<h2>Твой автомобиль заслуживает большего.</h2>
+<p>Свяжись с нами и выбери удобное время.</p>
+<a class="btn" href="https://wa.me/77000000000" target="_blank">НАПИСАТЬ В WHATSAPP →</a>
+</section>
+
+<footer>© 2026 BLACKLINE AUTO. DEMO PORTFOLIO PROJECT.</footer>
+</body>
+</html>
